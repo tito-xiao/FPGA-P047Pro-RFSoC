@@ -1,77 +1,2122 @@
 [
   {
     "file": "P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf",
-    "new_target": "05.教程和源码/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf.placeholder.md"
+    "old_target": "05.code/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf",
+    "new_target": "05.code/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf.placeholder.md"
   },
   {
     "file": "P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf",
-    "new_target": "05.教程和源码/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf.placeholder.md"
+    "old_target": "05.code/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf",
+    "new_target": "05.code/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf.placeholder.md"
   },
   {
     "file": "P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/4_RF/璞致PZSDR系列板卡之P047_P047Pro--射频开发指南.pdf",
-    "new_target": "05.教程和源码/4_RF/璞致PZSDR系列板卡之P047_P047Pro--射频开发指南.pdf.placeholder.md"
+    "old_target": "05.code/4_RF/璞致PZSDR系列板卡之P047_P047Pro--射频开发指南.pdf",
+    "new_target": "05.code/4_RF/璞致PZSDR系列板卡之P047_P047Pro--射频开发指南.pdf.placeholder.md"
   },
   {
     "file": "P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/1_FPGA/璞致PZSDR系列板卡之P047_P047Pro--FPGA开发指南.pdf",
-    "new_target": "05.教程和源码/1_FPGA/璞致PZSDR系列板卡之P047_P047Pro--FPGA开发指南.pdf.placeholder.md"
+    "old_target": "05.code/1_FPGA/璞致PZSDR系列板卡之P047_P047Pro--FPGA开发指南.pdf",
+    "new_target": "05.code/1_FPGA/璞致PZSDR系列板卡之P047_P047Pro--FPGA开发指南.pdf.placeholder.md"
   },
   {
     "file": "P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/2_ARM/璞致PZSDR系列板卡之P047_P047Pro--ARM裸机开发指南.pdf",
-    "new_target": "05.教程和源码/2_ARM/璞致PZSDR系列板卡之P047_P047Pro--ARM裸机开发指南.pdf.placeholder.md"
+    "old_target": "05.code/2_ARM/璞致PZSDR系列板卡之P047_P047Pro--ARM裸机开发指南.pdf",
+    "new_target": "05.code/2_ARM/璞致PZSDR系列板卡之P047_P047Pro--ARM裸机开发指南.pdf.placeholder.md"
   },
   {
     "file": "P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/3_Linux/璞致PZSDR系列板卡之P047_P047Pro--Linux开发指南.pdf",
-    "new_target": "05.教程和源码/3_Linux/璞致PZSDR系列板卡之P047_P047Pro--Linux开发指南.pdf.placeholder.md"
+    "old_target": "05.code/3_Linux/璞致PZSDR系列板卡之P047_P047Pro--Linux开发指南.pdf",
+    "new_target": "05.code/3_Linux/璞致PZSDR系列板卡之P047_P047Pro--Linux开发指南.pdf.placeholder.md"
   },
   {
     "file": "P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/5_PYNQ/5_PYNQ.rar",
-    "new_target": "05.教程和源码/5_PYNQ/5_PYNQ.rar.placeholder.md"
+    "old_target": "05.code/5_PYNQ/5_PYNQ.rar",
+    "new_target": "05.code/5_PYNQ/5_PYNQ.rar.placeholder.md"
   },
   {
     "file": "README_项目入口.md",
-    "old_target": "09.afdm_development/artifacts/afdm_workbench.zip",
-    "new_target": "09.afdm_development/artifacts/afdm_workbench.zip.placeholder.md"
+    "old_target": "08.ofdm_afdm/artifacts/afdm_workbench.zip",
+    "new_target": "08.ofdm_afdm/artifacts/afdm_workbench.zip.placeholder.md"
   },
   {
-    "file": "09.afdm_development/P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf",
-    "new_target": "05.教程和源码/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf.placeholder.md"
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/pl_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/pl_decode.json.placeholder.md"
   },
   {
-    "file": "09.afdm_development/P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf",
-    "new_target": "05.教程和源码/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf.placeholder.md"
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/adc_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/adc_decode.json.placeholder.md"
   },
   {
-    "file": "09.afdm_development/P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/4_RF/璞致PZSDR系列板卡之P047_P047Pro--射频开发指南.pdf",
-    "new_target": "05.教程和源码/4_RF/璞致PZSDR系列板卡之P047_P047Pro--射频开发指南.pdf.placeholder.md"
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/off_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/off_decode.json.placeholder.md"
   },
   {
-    "file": "09.afdm_development/P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/1_FPGA/璞致PZSDR系列板卡之P047_P047Pro--FPGA开发指南.pdf",
-    "new_target": "05.教程和源码/1_FPGA/璞致PZSDR系列板卡之P047_P047Pro--FPGA开发指南.pdf.placeholder.md"
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "04.硬件相关/01.原理图/PZSDR P047 schematic.pdf",
+    "new_target": "04.hardware/01.原理图/PZSDR P047 schematic.pdf.placeholder.md"
   },
   {
-    "file": "09.afdm_development/P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/2_ARM/璞致PZSDR系列板卡之P047_P047Pro--ARM裸机开发指南.pdf",
-    "new_target": "05.教程和源码/2_ARM/璞致PZSDR系列板卡之P047_P047Pro--ARM裸机开发指南.pdf.placeholder.md"
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "05.code/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf",
+    "new_target": "05.code/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf.placeholder.md"
   },
   {
-    "file": "09.afdm_development/P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/3_Linux/璞致PZSDR系列板卡之P047_P047Pro--Linux开发指南.pdf",
-    "new_target": "05.教程和源码/3_Linux/璞致PZSDR系列板卡之P047_P047Pro--Linux开发指南.pdf.placeholder.md"
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "07.test/ofdm_1000/ofdm_1000.srcs/sources_1/bd/system/system.bd",
+    "new_target": "07.test/ofdm_1000/ofdm_1000.srcs/sources_1/bd/system/system.bd.placeholder.md"
   },
   {
-    "file": "09.afdm_development/P047Pro_OFDM到AFDM学习开发路线.md",
-    "old_target": "05.教程和源码/5_PYNQ/5_PYNQ.rar",
-    "new_target": "05.教程和源码/5_PYNQ/5_PYNQ.rar.placeholder.md"
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "06.附件/璞致 Zynq UltraScale Plus RFSoC P047 P047Pro用户手册.pdf",
+    "new_target": "06.附件/璞致 Zynq UltraScale Plus RFSoC P047 P047Pro用户手册.pdf.placeholder.md"
+  },
+  {
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "06.附件/P047-P047PRO-射频开发平台测试报告.pdf",
+    "new_target": "06.附件/P047-P047PRO-射频开发平台测试报告.pdf.placeholder.md"
+  },
+  {
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "05.code/4_RF/璞致PZSDR系列板卡之P047_P047Pro--射频开发指南.pdf",
+    "new_target": "05.code/4_RF/璞致PZSDR系列板卡之P047_P047Pro--射频开发指南.pdf.placeholder.md"
+  },
+  {
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "05.code/4_RF/4_RF/2_PZ_RF47DR/Vitis/PZ_RF/Debug/PZ_RF.elf",
+    "new_target": "05.code/4_RF/4_RF/2_PZ_RF47DR/Vitis/PZ_RF/Debug/README_未上传.md"
+  },
+  {
+    "file": "07.test/ofdm_1000/BOARD.md",
+    "old_target": "05.code/4_RF/4_RF/2_PZ_RF47DR/Vitis/PZ_RF/src/main.c",
+    "new_target": "05.code/4_RF/4_RF/2_PZ_RF47DR/Vitis/PZ_RF/src/main.c.placeholder.md"
+  },
+  {
+    "file": "07.test/ofdm_1000/README.md",
+    "old_target": "07.test/ofdm_1000/ofdm_1000.bit",
+    "new_target": "07.test/ofdm_1000/ofdm_1000.bit.placeholder.md"
+  },
+  {
+    "file": "07.test/ofdm_1000/README.md",
+    "old_target": "07.test/ofdm_1000/ofdm_1000.ltx",
+    "new_target": "07.test/ofdm_1000/ofdm_1000.ltx.placeholder.md"
+  },
+  {
+    "file": "07.test/ofdm_1000/README.md",
+    "old_target": "07.test/ofdm_1000/ofdm_1000.xsa",
+    "new_target": "07.test/ofdm_1000/ofdm_1000.xsa.placeholder.md"
+  },
+  {
+    "file": "08.ofdm_afdm/README.md",
+    "old_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/02_rfsoc_ofdm_demonstrator.ipynb",
+    "new_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/02_rfsoc_ofdm_demonstrator.ipynb.placeholder.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "10.notebook/笔记/2026-12/图片",
+    "new_target": "10.notebook/笔记/2026-12/图片/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "10.notebook/笔记/2026-11/图片",
+    "new_target": "10.notebook/笔记/2026-11/图片"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_1000_rename_20261130",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_1000_rename_20261130"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_5200",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/03_pynq_introduction_P047Pro.ipynb",
+    "new_target": "08.ofdm_afdm/artifacts/03_pynq_introduction_P047Pro.ipynb.placeholder.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz_v2.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz_v2.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_2400_v2_20261124",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_2400_v2_20261124/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047pro_cw_2400MHz",
+    "new_target": "08.ofdm_afdm/artifacts/p047pro_cw_2400MHz/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_20261121",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_20261121"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_wiring_reference",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_wiring_reference/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_preparation_20261118",
+    "new_target": "08.ofdm_afdm/artifacts/b210_preparation_20261118/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/01_rfsoc_ofdm_setup.ipynb",
+    "new_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/01_rfsoc_ofdm_setup.ipynb.placeholder.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/02_afdm_software_baseline.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/02_afdm_software_baseline.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/02_rfsoc_ofdm_demonstrator.ipynb",
+    "new_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/02_rfsoc_ofdm_demonstrator.ipynb.placeholder.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/03_afdm_cpp_multipath.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/03_afdm_cpp_multipath.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/03_voila_rfsoc_ofdm_demonstrator.ipynb",
+    "new_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/03_voila_rfsoc_ofdm_demonstrator.ipynb.placeholder.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/04_afdm_doppler_known_channel.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/04_afdm_doppler_known_channel.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/05_afdm_channel_estimation.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/05_afdm_channel_estimation.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/06_afdm_framing_sync_crc.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/06_afdm_framing_sync_crc.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/07_afdm_iq_waveform_export.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/07_afdm_iq_waveform_export.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/08_afdm_offline_capture_receiver.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/08_afdm_offline_capture_receiver.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/08b_pynq_replay_capture.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/08b_pynq_replay_capture.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/09_afdm_fixedpoint_rtl_vectors.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/09_afdm_fixedpoint_rtl_vectors.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/10_afdm_software_stability.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/10_afdm_software_stability.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/afdm_runs",
+    "new_target": "08.ofdm_afdm/afdm_runs/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/software_run_20261117_final/summary.json",
+    "new_target": "08.ofdm_afdm/artifacts/software_run_20261117_final/summary.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/software_run_20261117_final/20261117-afdm-workbench-results.json",
+    "new_target": "08.ofdm_afdm/artifacts/software_run_20261117_final/20261117-afdm-workbench-results.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/rtl_sim",
+    "new_target": "08.ofdm_afdm/artifacts/rtl_sim/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "ofdm_baseline_b62ed1eb",
+    "new_target": "ofdm_baseline_b62ed1eb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/artifacts/earlier_stage_results",
+    "new_target": "08.ofdm_afdm/artifacts/earlier_stage_results/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "08.ofdm_afdm/notebooks/01_ofdm_software_loopback.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/01_ofdm_software_loopback.ipynb"
+  },
+  {
+    "file": "10.notebook/README.md",
+    "old_target": "10.notebook/笔记归档/2026-11-30_按日合并前原件.zip",
+    "new_target": "10.notebook/笔记归档/2026-11-30_按日合并前原件.zip.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-05.md",
+    "old_target": "[组会原始资料]",
+    "new_target": "10.notebook/资料/README_组会原始资料.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-12.md",
+    "old_target": "05.code/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf",
+    "new_target": "05.code/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-12.md",
+    "old_target": "05.code/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf",
+    "new_target": "05.code/5_PYNQ/璞致PZSDR系列板卡之P047_P047Pro--PYNQ开发指南.pdf.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-12.md",
+    "old_target": "05.code/4_RF/璞致PZSDR系列板卡之P047_P047Pro--射频开发指南.pdf",
+    "new_target": "05.code/4_RF/璞致PZSDR系列板卡之P047_P047Pro--射频开发指南.pdf.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-12.md",
+    "old_target": "05.code/1_FPGA/璞致PZSDR系列板卡之P047_P047Pro--FPGA开发指南.pdf",
+    "new_target": "05.code/1_FPGA/璞致PZSDR系列板卡之P047_P047Pro--FPGA开发指南.pdf.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-12.md",
+    "old_target": "05.code/2_ARM/璞致PZSDR系列板卡之P047_P047Pro--ARM裸机开发指南.pdf",
+    "new_target": "05.code/2_ARM/璞致PZSDR系列板卡之P047_P047Pro--ARM裸机开发指南.pdf.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-12.md",
+    "old_target": "05.code/3_Linux/璞致PZSDR系列板卡之P047_P047Pro--Linux开发指南.pdf",
+    "new_target": "05.code/3_Linux/璞致PZSDR系列板卡之P047_P047Pro--Linux开发指南.pdf.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-12.md",
+    "old_target": "05.code/5_PYNQ/5_PYNQ.rar",
+    "new_target": "05.code/5_PYNQ/5_PYNQ.rar.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-12.md",
+    "old_target": "[组会原始资料]",
+    "new_target": "10.notebook/资料/README_组会原始资料.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-14.md",
+    "old_target": "08.ofdm_afdm/notebooks/01_ofdm_software_loopback.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/01_ofdm_software_loopback.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-16.md",
+    "old_target": "11.rfsoc_book/notebook_G/images",
+    "new_target": "11.rfsoc_book/notebook_G/images/README_本地目录.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/artifacts/software_run_20261117_final/20261117-afdm-workbench-results.json",
+    "new_target": "08.ofdm_afdm/artifacts/software_run_20261117_final/20261117-afdm-workbench-results.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/01_rfsoc_ofdm_setup.ipynb",
+    "new_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/01_rfsoc_ofdm_setup.ipynb.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/notebooks/02_afdm_software_baseline.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/02_afdm_software_baseline.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/02_rfsoc_ofdm_demonstrator.ipynb",
+    "new_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/02_rfsoc_ofdm_demonstrator.ipynb.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/notebooks/03_afdm_cpp_multipath.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/03_afdm_cpp_multipath.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/03_voila_rfsoc_ofdm_demonstrator.ipynb",
+    "new_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/notebooks/03_voila_rfsoc_ofdm_demonstrator.ipynb.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/notebooks/04_afdm_doppler_known_channel.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/04_afdm_doppler_known_channel.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/notebooks/05_afdm_channel_estimation.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/05_afdm_channel_estimation.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/notebooks/06_afdm_framing_sync_crc.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/06_afdm_framing_sync_crc.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/notebooks/07_afdm_iq_waveform_export.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/07_afdm_iq_waveform_export.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/notebooks/08_afdm_offline_capture_receiver.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/08_afdm_offline_capture_receiver.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/notebooks/08b_pynq_replay_capture.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/08b_pynq_replay_capture.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/notebooks/09_afdm_fixedpoint_rtl_vectors.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/09_afdm_fixedpoint_rtl_vectors.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/notebooks/10_afdm_software_stability.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/10_afdm_software_stability.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/afdm_runs",
+    "new_target": "08.ofdm_afdm/afdm_runs"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/artifacts/software_run_20261117_final/summary.json",
+    "new_target": "08.ofdm_afdm/artifacts/software_run_20261117_final/summary.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/artifacts/software_run_20261117_final/20261117-afdm-workbench-results.json",
+    "new_target": "08.ofdm_afdm/artifacts/software_run_20261117_final/20261117-afdm-workbench-results.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/artifacts/rtl_sim",
+    "new_target": "08.ofdm_afdm/artifacts/rtl_sim"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "ofdm_baseline_b62ed1eb",
+    "new_target": "ofdm_baseline_b62ed1eb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-17.md",
+    "old_target": "08.ofdm_afdm/artifacts/earlier_stage_results",
+    "new_target": "08.ofdm_afdm/artifacts/earlier_stage_results"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "10.notebook/笔记/2026-11/图片/2026-11-19_p047pro_ofdm_loopback_original.jpg",
+    "new_target": "10.notebook/笔记/2026-11/图片/2026-11-19_p047pro_ofdm_loopback_original.jpg.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "10.notebook/笔记/2026-11/图片/2026-11-19_p047pro_ofdm_loopback_original.jpg",
+    "new_target": "10.notebook/笔记/2026-11/图片/2026-11-19_p047pro_ofdm_loopback_original.jpg.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py",
+    "new_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py",
+    "new_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py",
+    "new_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py",
+    "new_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/overlay.py",
+    "new_target": "08.ofdm_afdm/setup/rfsoc_ofdm_p047pro/rfsoc_ofdm/overlay.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz_v2.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz_v2.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz_v2.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz_v2.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "10.notebook/笔记归档/2026-11-18_OFDM学习笔记校验记录.json",
+    "new_target": "10.notebook/笔记归档/2026-11-18_OFDM学习笔记校验记录.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "10.notebook/笔记归档/2026-11-18_OFDM学习笔记原始归档.zip",
+    "new_target": "10.notebook/笔记归档/2026-11-18_OFDM学习笔记原始归档.zip.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "10.notebook/笔记归档/2026-11-18_OFDM学习笔记原始归档.zip.sha256",
+    "new_target": "10.notebook/笔记归档/2026-11-18_OFDM学习笔记原始归档.zip.sha256.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "10.notebook/笔记归档/2026-11-18_P047Pro实操笔记原始归档.zip",
+    "new_target": "10.notebook/笔记归档/2026-11-18_P047Pro实操笔记原始归档.zip.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "10.notebook/笔记归档/2026-11-18_P047Pro实操笔记原始归档.zip.sha256",
+    "new_target": "10.notebook/笔记归档/2026-11-18_P047Pro实操笔记原始归档.zip.sha256.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "10.notebook/笔记归档/2026-11-18_P047Pro实操笔记校验记录.json",
+    "new_target": "10.notebook/笔记归档/2026-11-18_P047Pro实操笔记校验记录.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-18.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_preparation_20261118",
+    "new_target": "08.ofdm_afdm/artifacts/b210_preparation_20261118"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py",
+    "new_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py",
+    "new_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py",
+    "new_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py",
+    "new_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py",
+    "new_target": "08.ofdm_afdm/scripts/ofdm_factory_tx_restart_check.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "[组会原始资料]",
+    "new_target": "10.notebook/资料/README_组会原始资料.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-19.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_wiring_reference",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_wiring_reference"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-20.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_antenna_wait_20261118"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-21.md",
+    "old_target": "07.test/ofdm_1000/README.md",
+    "new_target": "07.test/ofdm_1000/README.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-21.md",
+    "old_target": "07.test/ofdm_1000/BOARD.md",
+    "new_target": "07.test/ofdm_1000/BOARD.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-21.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_20261121",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_20261121"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-24.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz_v2.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz_v2.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-24.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-24.md",
+    "old_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz_v2.ipynb",
+    "new_target": "08.ofdm_afdm/notebooks/p047pro_ofdm_airlink_check_2400MHz_v2.ipynb"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-24.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_2400_v2_20261124",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_2400_v2_20261124"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-24.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047pro_cw_2400MHz",
+    "new_target": "08.ofdm_afdm/artifacts/p047pro_cw_2400MHz"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-25.md",
+    "old_target": "08.ofdm_afdm/artifacts/03_pynq_introduction_P047Pro.ipynb",
+    "new_target": "08.ofdm_afdm/artifacts/03_pynq_introduction_P047Pro.ipynb.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "07.test/ofdm_1000/README.md",
+    "new_target": "07.test/ofdm_1000/README.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "07.test/ofdm_1000/tx.json",
+    "new_target": "07.test/ofdm_1000/tx.json"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "07.test/ofdm_1000/BOARD.md",
+    "new_target": "07.test/ofdm_1000/BOARD.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/digital_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/digital_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/adc_lane_search.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/adc_lane_search.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "07.test/ofdm_1000/README.md",
+    "new_target": "07.test/ofdm_1000/README.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "07.test/ofdm_1000/ofdm_timing.rpt",
+    "new_target": "07.test/ofdm_1000/ofdm_timing.rpt.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "07.test/ofdm_1000/build.log",
+    "new_target": "07.test/ofdm_1000/build.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "07.test/ofdm_1000/ofdm_1000.bit",
+    "new_target": "07.test/ofdm_1000/ofdm_1000.bit.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "07.test/ofdm_1000/ofdm_1000.ltx",
+    "new_target": "07.test/ofdm_1000/ofdm_1000.ltx.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "07.test/ofdm_1000/ofdm_1000.xsa",
+    "new_target": "07.test/ofdm_1000/ofdm_1000.xsa.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141244/uart.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141244/uart.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141244/pl_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141244/pl_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141244/adc_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141244/adc_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141244/stop_confirmed.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141244/stop_confirmed.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/uart.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/uart.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/pl_bytes.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/pl_bytes.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/pl_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/pl_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/rx.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/rx.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/adc_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/adc_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/stop_tx.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/stop_tx.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/off_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/off_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/build_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/board_20261126_141819/build_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "06.附件/璞致 Zynq UltraScale Plus RFSoC P047 P047Pro用户手册.pdf",
+    "new_target": "06.附件/璞致 Zynq UltraScale Plus RFSoC P047 P047Pro用户手册.pdf.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "10.notebook/笔记/2026-11/图片/2026-11-26_horn_nameplate.jpg",
+    "new_target": "10.notebook/笔记/2026-11/图片/2026-11-26_horn_nameplate.jpg.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_160623/uart.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_160623/uart.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_160623/xsct.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_160623/xsct.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_160623/hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_160623/hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_160623/tx_muted_ila.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_160623/tx_muted_ila.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_160623/rx_off.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_160623/rx_off.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/pre_tx_readback_20261126_162109.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/pre_tx_readback_20261126_162109.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "10.notebook/笔记/2026-11/图片/2026-11-26_connector15.png",
+    "new_target": "10.notebook/笔记/2026-11/图片/2026-11-26_connector15.png.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/air_20261126_162613/burst.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/air_20261126_162613/burst.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/air_20261126_162613/after.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/air_20261126_162613/after.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/air_20261126_162613/tx.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/air_20261126_162613/tx.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/air_20261126_162613/tx_compare.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/air_20261126_162613/tx_compare.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/hardware/p047_ofdm/burst_5200.c",
+    "new_target": "08.ofdm_afdm/hardware/p047_ofdm/burst_5200.c"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/hardware/p047_ofdm/run_5200_burst.tcl",
+    "new_target": "08.ofdm_afdm/hardware/p047_ofdm/run_5200_burst.tcl"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/air_20261126_162613/burst.elf",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/air_20261126_162613/burst.elf.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/b210_ready_20261126_164111736/burst.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/b210_ready_20261126_164111736/burst.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/b210_ready_20261126_164111736/after.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/b210_ready_20261126_164111736/after.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/observe30_20261126_165034451/burst.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/observe30_20261126_165034451/burst.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/observe30_20261126_165034451/after.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/observe30_20261126_165034451/after.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/observe30_20261126_165034451/burst30.elf",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/observe30_20261126_165034451/burst30.elf.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/start.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/start.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/status.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/hardware/p047_ofdm/shielded_5200.tcl",
+    "new_target": "08.ofdm_afdm/hardware/p047_ofdm/shielded_5200.tcl"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/tx.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/tx.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/tx_compare.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/tx_compare.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/status_after_b210_1701.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/status_after_b210_1701.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/b210_1701_comparison.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/b210_1701_comparison.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/compare_b210_1701.py",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/compare_b210_1701.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/stop_20261126_171416729.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/stop_20261126_171416729.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/off_20261126_171416729.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/off_20261126_171416729.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/build_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/build_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/muted_firmware.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/muted_firmware.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/uart.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/uart.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/final_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/final_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/rx.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/rx.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/rx_off.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/rx_off.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/spectrum.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/spectrum.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/spectrum_summary.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/spectrum_summary.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/adc_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/adc_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/pl_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/pl_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/xsct.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/xsct.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/uart.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/uart.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/observation_30s.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/observation_30s.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/after_observation.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/after_observation.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/reference_spectrum.py",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/reference_spectrum.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/reference_spectrum.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/reference_spectrum.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/observe_30s.ps1",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/observe_30s.ps1.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/b210_edge_comparison.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/b210_edge_comparison.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/compare_b210_edge.py",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/muted_20261126_204615/compare_b210_edge.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/analyzer_20261126_211501129/before.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/analyzer_20261126_211501129/before.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/analyzer_20261126_211501129/clear_previous.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/analyzer_20261126_211501129/clear_previous.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/analyzer_20261126_211501129/reconfigure.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/analyzer_20261126_211501129/reconfigure.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/analyzer_20261126_211501129/measurement.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/analyzer_20261126_211501129/measurement.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/analyzer_20261126_211501129/after.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/analyzer_20261126_211501129/after.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "07.test/ofdm_1000/README.md",
+    "new_target": "07.test/ofdm_1000/README.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/b210_ready_20261126_164111736/burst.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/b210_ready_20261126_164111736/burst.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/observe30_20261126_165034451/burst.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/observe30_20261126_165034451/burst.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/off_20261126_171416729.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/profile_5200/shielded_20261126_165725220/off_20261126_171416729.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-26.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/ofdm_1000/ofdm_1000.xpr",
+    "new_target": "07.test/ofdm_1000/ofdm_1000.xpr"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/ofdm_5200/ofdm_5200.xpr",
+    "new_target": "07.test/ofdm_5200/ofdm_5200.xpr"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/tone_5200/tone_5200.xpr",
+    "new_target": "07.test/tone_5200/tone_5200.xpr"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/ofdm_1000/ofdm_1000.xpr",
+    "new_target": "07.test/ofdm_1000/ofdm_1000.xpr"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/build_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/build_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/config_1g.tcl",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261126/return_1g_20261126_173300682/config_1g.tcl.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/board_configure.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/board_configure.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/settings.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/settings.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/fpl_capture.py",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/fpl_capture.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/analyze.py",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/analyze.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/summary.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/summary.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/spectra.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/spectra.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/board_final_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/fpl1007_1g_20261127_195306271/board_final_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/board_on.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/board_on.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/board_last_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/board_last_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/tx_verify.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/tx_verify.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/tx.ila",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/tx.ila.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/lxi_discovery.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/lxi_discovery.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/meter_native_idn.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/meter_native_idn.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/ipv4_alias_removed.txt",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_live_1g_20261128_143513704/ipv4_alias_removed.txt.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/manual_1g_20261128_145111899/initial_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/manual_1g_20261128_145111899/initial_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/manual_1g_20261128_145111899/project_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/manual_1g_20261128_145111899/project_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/ofdm_1000/BOARD.md",
+    "new_target": "07.test/ofdm_1000/BOARD.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/manual_1g_20261128_145111899/vivado_final_controls.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/manual_1g_20261128_145111899/vivado_final_controls.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/manual_1g_20261128_145111899/final_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/manual_1g_20261128_145111899/final_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/manual_1g_20261128_145111899/offline_controls.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/manual_1g_20261128_145111899/offline_controls.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/lxi_identification.txt",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/lxi_identification.txt.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/ipv4_restored.txt",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/ipv4_restored.txt.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/initial_settings.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/initial_settings.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/display_zoom.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/display_zoom.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/live_traces.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/live_traces.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/live_readback.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/live_readback.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/initial_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/initial_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/ofdm_5200/ofdm_5200.xpr",
+    "new_target": "07.test/ofdm_5200/ofdm_5200.xpr"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/relocation_20261127_181353/project_files.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/relocation_20261127_181353/project_files.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/relocation_20261127_181353/final_project.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/relocation_20261127_181353/final_project.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/software_rom_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/software_rom_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/hardware/p047_ofdm/coax_5200/check_capture.py",
+    "new_target": "08.ofdm_afdm/hardware/p047_ofdm/coax_5200/check_capture.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/ofdm_5200/ofdm_5200.sim/sim_1/behav/xsim/simulate.log",
+    "new_target": "07.test/ofdm_5200/ofdm_5200.sim/README_未上传.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/ofdm_5200/ofdm_timing.rpt",
+    "new_target": "07.test/ofdm_5200/ofdm_timing.rpt.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/ofdm_5200/ofdm_5200.runs/impl_1/rfsoc_top_drc_routed.rpt",
+    "new_target": "07.test/ofdm_5200/ofdm_5200.runs/README_未上传.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/build_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/build_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/board/result.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/board/result.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/uart.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/uart.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/readback.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/readback.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/result.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/result.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/rx_decoded.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/rx_decoded.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/pl_bytes_decoded.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/pl_bytes_decoded.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/capture_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/capture_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/view_rx.tcl",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/view_rx.tcl.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/pl_bytes.ila",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/pl_bytes.ila.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/show_rx_spectrum.m",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115/coax_final/show_rx_spectrum.m.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/analyzer_20261127_175723112/start.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/analyzer_20261127_175723112/start.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/analyzer_20261127_175723112/after_ila.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/analyzer_20261127_175723112/after_ila.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/analyzer_20261127_175723112/tx.ila",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/analyzer_20261127_175723112/tx.ila.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/analyzer_20261127_175723112/tx_verify.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/analyzer_20261127_175723112/tx_verify.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/build_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/build_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/sim/rx_test.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/sim/rx_test.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/board_and_fpl.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/board_and_fpl.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/tx.ila",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/tx.ila.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/tx_verify.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/tx_verify.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/comparison.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/comparison.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/final_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/final_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/build_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/build_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/config.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/config.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/uart.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/uart.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/ila_off.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/ila_off.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/ila_on.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/ila_on.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/capture_view.tcl",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/capture_view.tcl.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/final_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/final_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/pl_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/pl_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/adc_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/adc_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/off_decode.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/off_decode.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/spectrum_summary.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/spectrum_summary.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/pl_bytes.ila",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/pl_bytes.ila.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/rx.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/rx.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/rx_off.csv",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/rx_off.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/show_rx_spectrum.m",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127/loopback_1g_20261127_154452938/show_rx_spectrum.m.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/tone_5200/README.md",
+    "new_target": "07.test/tone_5200/README.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/build_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/build_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/sim/tone_sim.log",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/sim/tone_sim.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/board_config.log",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/board_config.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/cw_fpl.py",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/cw_fpl.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/board_start.log",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/board_start.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/board_stop.log",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/board_stop.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/board_final_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/board_final_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/summary.json",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/summary.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/comparison.csv",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs/fpl1007_20261127_201707144/comparison.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/ofdm_5200/ofdm_5200.xpr",
+    "new_target": "07.test/ofdm_5200/ofdm_5200.xpr"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/relocation_20261127_181353/board_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/relocation_20261127_181353/board_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/vivado_controls_20261127_182832848/verify.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/vivado_controls_20261127_182832848/verify.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/tone_5200/README.md",
+    "new_target": "07.test/tone_5200/README.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/tone_5200/sim_check/xsim.log",
+    "new_target": "07.test/tone_5200/sim_check/xsim.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "07.test/tone_5200/timing.rpt",
+    "new_target": "07.test/tone_5200/timing.rpt.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "10.notebook/笔记归档/2026-11-27_射频实验笔记排版校样.pdf",
+    "new_target": "10.notebook/笔记归档/2026-11-27_射频实验笔记排版校样.pdf.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261127"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/20261127_165711115"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-27.md",
+    "old_target": "08.ofdm_afdm/artifacts/tone_5200_runs",
+    "new_target": "08.ofdm_afdm/artifacts/tone_5200_runs"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/live_readback.json",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128/fpl1007_air_1g_20261128_150526815/live_readback.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/fpl_snr.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/fpl_snr.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/crosscheck.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/crosscheck.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/ber_curve.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/ber_curve.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/counter_test.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/counter_test.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/board_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/board_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/first_scan.json",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/first_scan.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/first_scan.log",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/first_scan.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "07.test/ofdm_5200/tx.json",
+    "new_target": "07.test/ofdm_5200/tx.json"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/first_scan.json",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/first_scan.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/scripts/b210_ofdm_sweep.py",
+    "new_target": "08.ofdm_afdm/scripts/b210_ofdm_sweep.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/scripts/b210_rx_stream.py",
+    "new_target": "08.ofdm_afdm/scripts/b210_rx_stream.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/scripts/start_b210_spectrum.cmd",
+    "new_target": "08.ofdm_afdm/scripts/start_b210_spectrum.cmd"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/verify_sweep.py",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/verify_sweep.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/display_test.log",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/display_test.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/viewer_live.out.log",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_5200/sweep_20261128_163001690/viewer_live.out.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "07.test/ofdm_1000/BOARD.md",
+    "new_target": "07.test/ofdm_1000/BOARD.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/board_status_20261128_154815688.log",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/board_status_20261128_154815688.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/tx_off_20261128_154403488.cf32",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/tx_off_20261128_154403488.cf32.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/tx_off_20261128_154403488.log",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/tx_off_20261128_154403488.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/tx_off_20261128_154403488_check/file_check.json",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/tx_off_20261128_154403488_check/file_check.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/scripts/start_b210_spectrum.cmd",
+    "new_target": "08.ofdm_afdm/scripts/start_b210_spectrum.cmd"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/lower_vop.log",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/lower_vop.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/enable_low.log",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/enable_low.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/running_state.log",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/running_state.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/off_low.cf32",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/off_low.cf32.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/on.cf32",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/on.cf32.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/on.log",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/on.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/compare.json",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/compare.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/power_estimate.json",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g/direct_20261128_155919291/power_estimate.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "07.test/ofdm_1000/vivado_tx/stop.tcl",
+    "new_target": "07.test/ofdm_1000/vivado_tx/stop.tcl"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/ber_curve.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/ber_curve.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/ber_curve.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/ber_curve.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa00/frame_metrics.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa00/frame_metrics.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/crosscheck.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/crosscheck.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa00/pl_decisions.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa00/pl_decisions.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/fpl_snr.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/fpl_snr.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/fpl_readback.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/fpl_readback.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/hardware/p047_ofdm/coax_5200/analyze_ber.py",
+    "new_target": "08.ofdm_afdm/hardware/p047_ofdm/coax_5200/analyze_ber.py"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "07.test/ofdm_5200/tx.json",
+    "new_target": "07.test/ofdm_5200/tx.json"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa00/pl_decisions.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa00/pl_decisions.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa27/pl_decisions.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa27/pl_decisions.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/hardware/p047_ofdm/p047_ofdm_rx.v",
+    "new_target": "08.ofdm_afdm/hardware/p047_ofdm/p047_ofdm_rx.v"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/crosscheck.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/crosscheck.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/verify_results.py",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/verify_results.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/counter_test.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/counter_test.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/hardware/p047_ofdm/coax_5200/ber_capture.tcl",
+    "new_target": "08.ofdm_afdm/hardware/p047_ofdm/coax_5200/ber_capture.tcl"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/hardware/p047_ofdm/coax_5200/ber_dsa.tcl",
+    "new_target": "08.ofdm_afdm/hardware/p047_ofdm/coax_5200/ber_dsa.tcl"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa00.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa00.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa27.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/dsa27.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/hardware/p047_ofdm/coax_5200/plot_ber.m",
+    "new_target": "08.ofdm_afdm/hardware/p047_ofdm/coax_5200/plot_ber.m"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/ber_curve.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/ber_curve.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/initial_dsa.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/initial_dsa.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/final_dsa.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/final_dsa.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/final_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940/final_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/baseline.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/baseline.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/spectra.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/spectra.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/plot_baseline.m",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/plot_baseline.m.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/wide_on.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/wide_on.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/wide_off.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/wide_off.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/wide_off_check.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/wide_off_check.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/summary.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl1007_5200_20261127_200728194/summary.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/summary.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/summary.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/wide_on.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/wide_on.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/final_meter.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/final_meter.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "07.test/ofdm_5200/ofdm_5200.xpr",
+    "new_target": "07.test/ofdm_5200/ofdm_5200.xpr"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/build_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/build_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/configure.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/configure.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/off_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/off_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "07.test/ofdm_5200/tx.json",
+    "new_target": "07.test/ofdm_5200/tx.json"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/tx.ila",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/tx.ila.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/tx_verify.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/tx_verify.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/measure_baseline.py",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/measure_baseline.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/settings.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/settings.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/wide_on.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/wide_on.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/fpl_capture.py",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/fpl_capture.py.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/on_gate.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/on_gate.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/off_check_gate.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/off_check_gate.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/analyzer_20261127_175723112/capture_tx.tcl",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/analyzer_20261127_175723112/capture_tx.tcl.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/trace_on.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/trace_on.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/trace_off.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/trace_off.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/trace_off_check.csv",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/trace_off_check.csv.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/capture_hashes.json",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/capture_hashes.json.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/final_status.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292/final_status.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "07.test/ofdm_5200/vivado_tx/stop.tcl",
+    "new_target": "07.test/ofdm_5200/vivado_tx/stop.tcl"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "07.test/ofdm_1000/BOARD.md",
+    "new_target": "07.test/ofdm_1000/BOARD.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_1g",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_1g"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/b210_rx2_5200",
+    "new_target": "08.ofdm_afdm/artifacts/b210_rx2_5200"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/ber_20261128_172307940"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_5200_runs/fpl_baseline_20261128_165751292"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-28.md",
+    "old_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128",
+    "new_target": "08.ofdm_afdm/artifacts/p047_ofdm_07test_20261128"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-30.md",
+    "old_target": "07.test/ofdm_1000/ofdm_1000.xpr",
+    "new_target": "07.test/ofdm_1000/ofdm_1000.xpr"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-30.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_1000_rename_20261130/verify_190541832/verify_project.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_1000_rename_20261130/verify_190541832/verify_project.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-30.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_1000_rename_20261130/verify_190541832/xsim/xsim.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_1000_rename_20261130/verify_190541832/xsim/xsim.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-30.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_1000_rename_20261130/verify_190541832/controls_offline.log",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_1000_rename_20261130/verify_190541832/controls_offline.log.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-30.md",
+    "old_target": "10.notebook/笔记归档/2026-11-30_Obsidian迁移校对.zip",
+    "new_target": "10.notebook/笔记归档/2026-11-30_Obsidian迁移校对.zip.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-30.md",
+    "old_target": "10.notebook/笔记归档/2026-11-30_日期整理前原件.zip",
+    "new_target": "10.notebook/笔记归档/2026-11-30_日期整理前原件.zip.placeholder.md"
+  },
+  {
+    "file": "10.notebook/笔记/2026-11/2026-11-30.md",
+    "old_target": "08.ofdm_afdm/artifacts/ofdm_1000_rename_20261130",
+    "new_target": "08.ofdm_afdm/artifacts/ofdm_1000_rename_20261130"
   }
 ]

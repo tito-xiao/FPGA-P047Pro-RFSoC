@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wave_config>
+  <wave_state>
+	</wave_state>
+  <db_ref_list>
+    <db_ref path="hw_ila_data_1.wdb" id="1" type="auto">
+      <top_modules>
+        <top_module name="top">
+				</top_module>
+      </top_modules>
+    </db_ref>
+  </db_ref_list>
+  <zoom_setting>
+    <ZoomStartTime time="440" />
+    <ZoomEndTime time="572" />
+    <Cursor1Time time="512" />
+  </zoom_setting>
+  <column_width_setting>
+    <NameColumnWidth column_width="200" />
+    <ValueColumnWidth column_width="80" />
+  </column_width_setting>
+  <WVObjectSize size="4">
+	</WVObjectSize>
+  <wvobject fp_name="rx_i0" type="array" db_ref_id="1">
+    <obj_property name="ElementShortName">rx_i0[15:0]</obj_property>
+    <obj_property name="ObjectShortName">rx_i0[15:0]</obj_property>
+    <obj_property name="DisplayName">FullPathName</obj_property>
+    <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+    <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+    <obj_property name="CellHeight">110</obj_property>
+    <obj_property name="AnalogYRangeType">ANALOG_YRANGETYPE_AUTO</obj_property>
+    <obj_property name="AnalogInterpolation">ANALOG_INTERPOLATION_LINEAR</obj_property>
+    <obj_property name="UseCustomSignalColor">true</obj_property>
+    <obj_property name="CustomSignalColor">#55D7F0</obj_property>
+  </wvobject>
+  <wvobject fp_name="rx_q0" type="array" db_ref_id="1">
+    <obj_property name="ElementShortName">rx_q0[15:0]</obj_property>
+    <obj_property name="ObjectShortName">rx_q0[15:0]</obj_property>
+    <obj_property name="DisplayName">FullPathName</obj_property>
+    <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+    <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+    <obj_property name="CellHeight">110</obj_property>
+    <obj_property name="AnalogYRangeType">ANALOG_YRANGETYPE_AUTO</obj_property>
+    <obj_property name="AnalogInterpolation">ANALOG_INTERPOLATION_LINEAR</obj_property>
+    <obj_property name="UseCustomSignalColor">true</obj_property>
+    <obj_property name="CustomSignalColor">#FFB85C</obj_property>
+  </wvobject>
+  <wvobject fp_name="rx_frame_done" type="logic" db_ref_id="1">
+    <obj_property name="ElementShortName">rx_frame_done</obj_property>
+    <obj_property name="ObjectShortName">rx_frame_done</obj_property>
+    <obj_property name="DisplayName">FullPathName</obj_property>
+    <obj_property name="Radix">HEXRADIX</obj_property>
+  </wvobject>
+  <wvobject fp_name="rx_crc_ok" type="logic" db_ref_id="1">
+    <obj_property name="ElementShortName">rx_crc_ok</obj_property>
+    <obj_property name="ObjectShortName">rx_crc_ok</obj_property>
+    <obj_property name="DisplayName">FullPathName</obj_property>
+    <obj_property name="Radix">HEXRADIX</obj_property>
+  </wvobject>
+</wave_config>

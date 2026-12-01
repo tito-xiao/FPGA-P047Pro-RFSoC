@@ -6,7 +6,7 @@
 
 **第一周优先复现厂家已经适配的 PYNQ OFDM 收发机。随后补齐可校验的数据收发、源码重建和算法修改能力，再迁移到 AFDM。**
 
-本地 `5_PYNQ` 资料已经提供 P047Pro 镜像、OFDM 的 `.bit/.hwh`、Python 驱动、演示 Notebook、OFDM 算法模型以及生成的 HDL/IP。厂家指南第 19～20 页说明了 OFDM 演示，射频接线为 **TX4 → RX2**。OFDM 发射和接收算法在 FPGA 的 PL 中运行，Python 负责配置、采集和显示。[厂家 PYNQ 开发指南](05.%E6%95%99%E7%A8%8B%E5%92%8C%E6%BA%90%E7%A0%81/5_PYNQ/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--PYNQ%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md)
+本地 `5_PYNQ` 资料已经提供 P047Pro 镜像、OFDM 的 `.bit/.hwh`、Python 驱动、演示 Notebook、OFDM 算法模型以及生成的 HDL/IP。厂家指南第 19～20 页说明了 OFDM 演示，射频接线为 **TX4 → RX2**。OFDM 发射和接收算法在 FPGA 的 PL 中运行，Python 负责配置、采集和显示。[厂家 PYNQ 开发指南](05.code/5_PYNQ/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--PYNQ%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md)
 
 这次检查已覆盖教程、压缩包目录和其中的关键源码。PYNQ 镜像的启动、OFDM 射频回环以及当前板卡的实测性能均待执行验证。
 
@@ -64,12 +64,12 @@ flowchart LR
 
 | 优先级 | 本地资料 | 只需先看的部分 | 用途 |
 |---|---|---|---|
-| 第一周必看 | [PYNQ 开发指南](05.%E6%95%99%E7%A8%8B%E5%92%8C%E6%BA%90%E7%A0%81/5_PYNQ/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--PYNQ%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md) | 第 4～5 页启动，第 7～12 页环境与安装，第 19～20 页 OFDM | 跑通主线 |
+| 第一周必看 | [PYNQ 开发指南](05.code/5_PYNQ/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--PYNQ%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md) | 第 4～5 页启动，第 7～12 页环境与安装，第 19～20 页 OFDM | 跑通主线 |
 | 第一周按需 | 同一 PYNQ 指南 | 第 13～16 页 `notebook_A`，第 17～18 页 `notebook_G` | A 用于 NCO 与采集入门，G 用于了解消息与图片传输 |
-| 射频排错时看 | [射频开发指南](05.%E6%95%99%E7%A8%8B%E5%92%8C%E6%BA%90%E7%A0%81/4_RF/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--%E5%B0%84%E9%A2%91%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md) | 第 28～35 页 | 利用裸机例程定位时钟、RFDC、通道问题 |
-| 改硬件前看 | [FPGA 开发指南](05.%E6%95%99%E7%A8%8B%E5%92%8C%E6%BA%90%E7%A0%81/1_FPGA/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--FPGA%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md) | §3.1.3 仿真、§3.3 RAM/ILA、§3.6 FIFO | 掌握抓信号、缓冲与仿真 |
-| 增加寄存器或 DMA 时看 | [ARM 裸机开发指南](05.%E6%95%99%E7%A8%8B%E5%92%8C%E6%BA%90%E7%A0%81/2_ARM/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--ARM%E8%A3%B8%E6%9C%BA%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md) | 第 2 章串口、第 12 章 AXI-Lite、第 15 章 DMA，DMA 位于第 176～190 页 | 理解软件怎样控制硬件、搬运数据 |
-| 自定义系统时再看 | [Linux 开发指南](05.%E6%95%99%E7%A8%8B%E5%92%8C%E6%BA%90%E7%A0%81/3_Linux/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--Linux%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md) | 启动、网络，以及实际需要修改的章节 | 支持后期系统开发 |
+| 射频排错时看 | [射频开发指南](05.code/4_RF/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--%E5%B0%84%E9%A2%91%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md) | 第 28～35 页 | 利用裸机例程定位时钟、RFDC、通道问题 |
+| 改硬件前看 | [FPGA 开发指南](05.code/1_FPGA/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--FPGA%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md) | §3.1.3 仿真、§3.3 RAM/ILA、§3.6 FIFO | 掌握抓信号、缓冲与仿真 |
+| 增加寄存器或 DMA 时看 | [ARM 裸机开发指南](05.code/2_ARM/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--ARM%E8%A3%B8%E6%9C%BA%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md) | 第 2 章串口、第 12 章 AXI-Lite、第 15 章 DMA，DMA 位于第 176～190 页 | 理解软件怎样控制硬件、搬运数据 |
+| 自定义系统时再看 | [Linux 开发指南](05.code/3_Linux/%E7%92%9E%E8%87%B4PZSDR%E7%B3%BB%E5%88%97%E6%9D%BF%E5%8D%A1%E4%B9%8BP047_P047Pro--Linux%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97.pdf.placeholder.md) | 启动、网络，以及实际需要修改的章节 | 支持后期系统开发 |
 
 工作区还存在 `07.test/led_flash`、`07.test/led_pwm` 和 `07.test/uart`。这些工程可用于复习已有操作，是否已经上板验收以你的实验记录为准。
 
@@ -77,7 +77,7 @@ flowchart LR
 
 ### 3.2 压缩包中已经具备的文件
 
-以下路径均位于 [5_PYNQ.rar](05.%E6%95%99%E7%A8%8B%E5%92%8C%E6%BA%90%E7%A0%81/5_PYNQ/5_PYNQ.rar.placeholder.md) 内，使用前先解压所需内容。归档内根目录为 `5_PYNQ/`。
+以下路径均位于 [5_PYNQ.rar](05.code/5_PYNQ/5_PYNQ.rar.placeholder.md) 内，使用前先解压所需内容。归档内根目录为 `5_PYNQ/`。
 
 | 归档内相对路径 | 用途 |
 |---|---|
@@ -125,7 +125,7 @@ flowchart LR
 2. 查看现有 SD 卡是否已经能启动厂家 PYNQ。需要写镜像时，先保留原卡内容，核对目标卡和镜像展开大小，使用 `PZ-P047PRO.img`。
 3. 断电调整为 SD 启动，启动后从串口记录日志。串口配置沿用 115200、8N1，上次检查识别到的端口为 COM6，执行时以当前枚举为准。
 4. 板卡和电脑连到同一局域网，通过串口 `ip addr` 或教程中的 `ifconfig` 查看板卡地址。
-5. 浏览器访问 `http://<板卡IP>:9090/lab`。厂家镜像指南给出的初始密码为 `xilinx`。
+5. 浏览器访问 `http://<板卡IP>:9090/lab`。厂家镜像指南给出的初始密码见本地设备指南。
 6. 发起第 3.3 节的源码索取。
 
 **验收**为可以进入 JupyterLab、执行简单 Python 单元格，并保存串口启动日志、板卡 IP 和系统版本。

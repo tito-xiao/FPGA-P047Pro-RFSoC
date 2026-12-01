@@ -1,0 +1,24 @@
+{
+  "config": {
+    "n": 32,
+    "prefix": 8,
+    "c1": 0,
+    "c2": 0,
+    "sample_rate_hz": 61440000.0,
+    "training_blocks": 2,
+    "data_blocks": 8,
+    "max_delay": 8,
+    "max_paths": 3,
+    "nu_bound": 3.0,
+    "nu_step": 0.1,
+    "seed": 47047
+  },
+  "stream_rate_hz": 245760000,
+  "oversample": 4,
+  "words": 504,
+  "sequence": 21,
+  "payload_hex": "e4bda0e5a5bdefbc8c5030343750726f204f46444defbc81",
+  "counts_per_unit": 1040.7126987765514,
+  "peak_fraction": 0.12,
+  "rom_sha256": "243015804465f68d0ca57082e8e23f228fdd08c68f011be45eaaf6b429ec7088"
+}
