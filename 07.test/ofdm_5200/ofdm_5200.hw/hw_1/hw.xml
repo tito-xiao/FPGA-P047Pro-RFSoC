@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Product Version: Vivado v2023.1 (64-bit)                                     -->
+<!--                                                                              -->
+<!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                        -->
+<!-- Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.        -->
+
+<hwsession version="1" minor="2">
+  <device name="xczu47dr_0" gui_info="dashboard1=hw_ila_1[xczu47dr_0/hw_ila_1/Settings=ILA_SETTINGS_1;xczu47dr_0/hw_ila_1/Trigger Setup=ILA_TRIGGER_1;xczu47dr_0/hw_ila_1/Waveform=ILA_WAVE_1;xczu47dr_0/hw_ila_1/Capture Setup=ILA_CAPTURE_1;xczu47dr_0/hw_ila_1/Status=ILA_STATUS_1;]"/>
+  <ObjectList object_type="hw_device" gui_info="">
+    <Object name="xczu47dr_0" gui_info="">
+      <Properties Property="FULL_PROBES.FILE" value="$_project_name_.runs/impl_1/rfsoc_top.ltx"/>
+      <Properties Property="PROBES.FILE" value="$_project_name_.runs/impl_1/rfsoc_top.ltx"/>
+      <Properties Property="PROGRAM.HW_BITSTREAM" value="$_project_name_.runs/impl_1/rfsoc_top.bit"/>
+      <Properties Property="SLR.COUNT" value="1"/>
+    </Object>
+  </ObjectList>
+  <ObjectList object_type="hw_ila" gui_info="">
+    <Object name="ila_0" gui_info="">
+      <Properties Property="CONTROL.TRIGGER_CONDITION" value="AND"/>
+      <Properties Property="CORE_REFRESH_RATE_MS" value="500"/>
+    </Object>
+  </ObjectList>
+  <probeset name="hw project" active="false">
+    <probe type="ila" busType="bus" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq26&apos;hXXX_XXXX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq26&apos;hXXX_XXXX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="hw_ila_1"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe1[25:0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq26&apos;hXXX_XXXX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="ofdm_probe_flags[25]"/>
+        <net name="ofdm_probe_flags[24]"/>
+        <net name="ofdm_probe_flags[23]"/>
+        <net name="ofdm_probe_flags[22]"/>
+        <net name="ofdm_probe_flags[21]"/>
+        <net name="ofdm_probe_flags[20]"/>
+        <net name="ofdm_probe_flags[19]"/>
+        <net name="ofdm_probe_flags[18]"/>
+        <net name="ofdm_probe_flags[17]"/>
+        <net name="ofdm_probe_flags[16]"/>
+        <net name="ofdm_probe_flags[15]"/>
+        <net name="ofdm_probe_flags[14]"/>
+        <net name="ofdm_probe_flags[13]"/>
+        <net name="ofdm_probe_flags[12]"/>
+        <net name="ofdm_probe_flags[11]"/>
+        <net name="ofdm_probe_flags[10]"/>
+        <net name="ofdm_probe_flags[9]"/>
+        <net name="ofdm_probe_flags[8]"/>
+        <net name="ofdm_probe_flags[7]"/>
+        <net name="ofdm_probe_flags[6]"/>
+        <net name="ofdm_probe_flags[5]"/>
+        <net name="ofdm_probe_flags[4]"/>
+        <net name="ofdm_probe_flags[3]"/>
+        <net name="ofdm_probe_flags[2]"/>
+        <net name="ofdm_probe_flags[1]"/>
+        <net name="ofdm_probe_flags[0]"/>
+      </nets>
+    </probe>
+    <probe type="ila" busType="bus" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq256&apos;hXXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq256&apos;hXXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="hw_ila_1"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe0[255:0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq256&apos;hXXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX_XXXX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="ofdm_probe_samples[255]"/>
+        <net name="ofdm_probe_samples[254]"/>
+        <net name="ofdm_probe_samples[253]"/>
+        <net name="ofdm_probe_samples[252]"/>
+        <net name="ofdm_probe_samples[251]"/>
+        <net name="ofdm_probe_samples[250]"/>
+        <net name="ofdm_probe_samples[249]"/>
+        <net name="ofdm_probe_samples[248]"/>
+        <net name="ofdm_probe_samples[247]"/>
+        <net name="ofdm_probe_samples[246]"/>
+        <net name="ofdm_probe_samples[245]"/>
+        <net name="ofdm_probe_samples[244]"/>
+        <net name="ofdm_probe_samples[243]"/>
+        <net name="ofdm_probe_samples[242]"/>
+        <net name="ofdm_probe_samples[241]"/>
+        <net name="ofdm_probe_samples[240]"/>
+        <net name="ofdm_probe_samples[239]"/>
+        <net name="ofdm_probe_samples[238]"/>
+        <net name="ofdm_probe_samples[237]"/>
+        <net name="ofdm_probe_samples[236]"/>
+        <net name="ofdm_probe_samples[235]"/>
+        <net name="ofdm_probe_samples[234]"/>
+        <net name="ofdm_probe_samples[233]"/>
+        <net name="ofdm_probe_samples[232]"/>
+        <net name="ofdm_probe_samples[231]"/>
+        <net name="ofdm_probe_samples[230]"/>
+        <net name="ofdm_probe_samples[229]"/>
+        <net name="ofdm_probe_samples[228]"/>
+        <net name="ofdm_probe_samples[227]"/>
+        <net name="ofdm_probe_samples[226]"/>
+        <net name="ofdm_probe_samples[225]"/>
+        <net name="ofdm_probe_samples[224]"/>
+        <net name="ofdm_probe_samples[223]"/>
+        <net name="ofdm_probe_samples[222]"/>
+        <net name="ofdm_probe_samples[221]"/>
+        <net name="ofdm_probe_samples[220]"/>
+        <net name="ofdm_probe_samples[219]"/>
+        <net name="ofdm_probe_samples[218]"/>
+        <net name="ofdm_probe_samples[217]"/>
+        <net name="ofdm_probe_samples[216]"/>
+        <net name="ofdm_probe_samples[215]"/>
+        <net name="ofdm_probe_samples[214]"/>
+        <net name="ofdm_probe_samples[213]"/>
+        <net name="ofdm_probe_samples[212]"/>
+        <net name="ofdm_probe_samples[211]"/>
+        <net name="ofdm_probe_samples[210]"/>
+        <net name="ofdm_probe_samples[209]"/>
+        <net name="ofdm_probe_samples[208]"/>
+        <net name="ofdm_probe_samples[207]"/>
+        <net name="ofdm_probe_samples[206]"/>
+        <net name="ofdm_probe_samples[205]"/>
+        <net name="ofdm_probe_samples[204]"/>
+        <net name="ofdm_probe_samples[203]"/>
+        <net name="ofdm_probe_samples[202]"/>
+        <net name="ofdm_probe_samples[201]"/>
+        <net name="ofdm_probe_samples[200]"/>
+        <net name="ofdm_probe_samples[199]"/>
+        <net name="ofdm_probe_samples[198]"/>
+        <net name="ofdm_probe_samples[197]"/>
+        <net name="ofdm_probe_samples[196]"/>
+        <net name="ofdm_probe_samples[195]"/>
+        <net name="ofdm_probe_samples[194]"/>
+        <net name="ofdm_probe_samples[193]"/>
+        <net name="ofdm_probe_samples[192]"/>
+        <net name="ofdm_probe_samples[191]"/>
+        <net name="ofdm_probe_samples[190]"/>
+        <net name="ofdm_probe_samples[189]"/>
+        <net name="ofdm_probe_samples[188]"/>
+        <net name="ofdm_probe_samples[187]"/>
+        <net name="ofdm_probe_samples[186]"/>
+        <net name="ofdm_probe_samples[185]"/>
+        <net name="ofdm_probe_samples[184]"/>
+        <net name="ofdm_probe_samples[183]"/>
+        <net name="ofdm_probe_samples[182]"/>
+        <net name="ofdm_probe_samples[181]"/>
+        <net name="ofdm_probe_samples[180]"/>
+        <net name="ofdm_probe_samples[179]"/>
+        <net name="ofdm_probe_samples[178]"/>
+        <net name="ofdm_probe_samples[177]"/>
+        <net name="ofdm_probe_samples[176]"/>
+        <net name="ofdm_probe_samples[175]"/>
+        <net name="ofdm_probe_samples[174]"/>
+        <net name="ofdm_probe_samples[173]"/>
+        <net name="ofdm_probe_samples[172]"/>
+        <net name="ofdm_probe_samples[171]"/>
+        <net name="ofdm_probe_samples[170]"/>
+        <net name="ofdm_probe_samples[169]"/>
+        <net name="ofdm_probe_samples[168]"/>
+        <net name="ofdm_probe_samples[167]"/>
+        <net name="ofdm_probe_samples[166]"/>
+        <net name="ofdm_probe_samples[165]"/>
+        <net name="ofdm_probe_samples[164]"/>
+        <net name="ofdm_probe_samples[163]"/>
+        <net name="ofdm_probe_samples[162]"/>
+        <net name="ofdm_probe_samples[161]"/>
+        <net name="ofdm_probe_samples[160]"/>
+        <net name="ofdm_probe_samples[159]"/>
+        <net name="ofdm_probe_samples[158]"/>
+        <net name="ofdm_probe_samples[157]"/>
+        <net name="ofdm_probe_samples[156]"/>
+        <net name="ofdm_probe_samples[155]"/>
+        <net name="ofdm_probe_samples[154]"/>
+        <net name="ofdm_probe_samples[153]"/>
+        <net name="ofdm_probe_samples[152]"/>
+        <net name="ofdm_probe_samples[151]"/>
+        <net name="ofdm_probe_samples[150]"/>
+        <net name="ofdm_probe_samples[149]"/>
+        <net name="ofdm_probe_samples[148]"/>
+        <net name="ofdm_probe_samples[147]"/>
+        <net name="ofdm_probe_samples[146]"/>
+        <net name="ofdm_probe_samples[145]"/>
+        <net name="ofdm_probe_samples[144]"/>
+        <net name="ofdm_probe_samples[143]"/>
+        <net name="ofdm_probe_samples[142]"/>
+        <net name="ofdm_probe_samples[141]"/>
+        <net name="ofdm_probe_samples[140]"/>
+        <net name="ofdm_probe_samples[139]"/>
+        <net name="ofdm_probe_samples[138]"/>
+        <net name="ofdm_probe_samples[137]"/>
+        <net name="ofdm_probe_samples[136]"/>
+        <net name="ofdm_probe_samples[135]"/>
+        <net name="ofdm_probe_samples[134]"/>
+        <net name="ofdm_probe_samples[133]"/>
+        <net name="ofdm_probe_samples[132]"/>
+        <net name="ofdm_probe_samples[131]"/>
+        <net name="ofdm_probe_samples[130]"/>
+        <net name="ofdm_probe_samples[129]"/>
+        <net name="ofdm_probe_samples[128]"/>
+        <net name="ofdm_probe_samples[127]"/>
+        <net name="ofdm_probe_samples[126]"/>
+        <net name="ofdm_probe_samples[125]"/>
+        <net name="ofdm_probe_samples[124]"/>
+        <net name="ofdm_probe_samples[123]"/>
+        <net name="ofdm_probe_samples[122]"/>
+        <net name="ofdm_probe_samples[121]"/>
+        <net name="ofdm_probe_samples[120]"/>
+        <net name="ofdm_probe_samples[119]"/>
+        <net name="ofdm_probe_samples[118]"/>
+        <net name="ofdm_probe_samples[117]"/>
+        <net name="ofdm_probe_samples[116]"/>
+        <net name="ofdm_probe_samples[115]"/>
+        <net name="ofdm_probe_samples[114]"/>
+        <net name="ofdm_probe_samples[113]"/>
+        <net name="ofdm_probe_samples[112]"/>
+        <net name="ofdm_probe_samples[111]"/>
+        <net name="ofdm_probe_samples[110]"/>
+        <net name="ofdm_probe_samples[109]"/>
+        <net name="ofdm_probe_samples[108]"/>
+        <net name="ofdm_probe_samples[107]"/>
+        <net name="ofdm_probe_samples[106]"/>
+        <net name="ofdm_probe_samples[105]"/>
+        <net name="ofdm_probe_samples[104]"/>
+        <net name="ofdm_probe_samples[103]"/>
+        <net name="ofdm_probe_samples[102]"/>
+        <net name="ofdm_probe_samples[101]"/>
+        <net name="ofdm_probe_samples[100]"/>
+        <net name="ofdm_probe_samples[99]"/>
+        <net name="ofdm_probe_samples[98]"/>
+        <net name="ofdm_probe_samples[97]"/>
+        <net name="ofdm_probe_samples[96]"/>
+        <net name="ofdm_probe_samples[95]"/>
+        <net name="ofdm_probe_samples[94]"/>
+        <net name="ofdm_probe_samples[93]"/>
+        <net name="ofdm_probe_samples[92]"/>
+        <net name="ofdm_probe_samples[91]"/>
+        <net name="ofdm_probe_samples[90]"/>
+        <net name="ofdm_probe_samples[89]"/>
+        <net name="ofdm_probe_samples[88]"/>
+        <net name="ofdm_probe_samples[87]"/>
+        <net name="ofdm_probe_samples[86]"/>
+        <net name="ofdm_probe_samples[85]"/>
+        <net name="ofdm_probe_samples[84]"/>
+        <net name="ofdm_probe_samples[83]"/>
+        <net name="ofdm_probe_samples[82]"/>
+        <net name="ofdm_probe_samples[81]"/>
+        <net name="ofdm_probe_samples[80]"/>
+        <net name="ofdm_probe_samples[79]"/>
+        <net name="ofdm_probe_samples[78]"/>
+        <net name="ofdm_probe_samples[77]"/>
+        <net name="ofdm_probe_samples[76]"/>
+        <net name="ofdm_probe_samples[75]"/>
+        <net name="ofdm_probe_samples[74]"/>
+        <net name="ofdm_probe_samples[73]"/>
+        <net name="ofdm_probe_samples[72]"/>
+        <net name="ofdm_probe_samples[71]"/>
+        <net name="ofdm_probe_samples[70]"/>
+        <net name="ofdm_probe_samples[69]"/>
+        <net name="ofdm_probe_samples[68]"/>
+        <net name="ofdm_probe_samples[67]"/>
+        <net name="ofdm_probe_samples[66]"/>
+        <net name="ofdm_probe_samples[65]"/>
+        <net name="ofdm_probe_samples[64]"/>
+        <net name="ofdm_probe_samples[63]"/>
+        <net name="ofdm_probe_samples[62]"/>
+        <net name="ofdm_probe_samples[61]"/>
+        <net name="ofdm_probe_samples[60]"/>
+        <net name="ofdm_probe_samples[59]"/>
+        <net name="ofdm_probe_samples[58]"/>
+        <net name="ofdm_probe_samples[57]"/>
+        <net name="ofdm_probe_samples[56]"/>
+        <net name="ofdm_probe_samples[55]"/>
+        <net name="ofdm_probe_samples[54]"/>
+        <net name="ofdm_probe_samples[53]"/>
+        <net name="ofdm_probe_samples[52]"/>
+        <net name="ofdm_probe_samples[51]"/>
+        <net name="ofdm_probe_samples[50]"/>
+        <net name="ofdm_probe_samples[49]"/>
+        <net name="ofdm_probe_samples[48]"/>
+        <net name="ofdm_probe_samples[47]"/>
+        <net name="ofdm_probe_samples[46]"/>
+        <net name="ofdm_probe_samples[45]"/>
+        <net name="ofdm_probe_samples[44]"/>
+        <net name="ofdm_probe_samples[43]"/>
+        <net name="ofdm_probe_samples[42]"/>
+        <net name="ofdm_probe_samples[41]"/>
+        <net name="ofdm_probe_samples[40]"/>
+        <net name="ofdm_probe_samples[39]"/>
+        <net name="ofdm_probe_samples[38]"/>
+        <net name="ofdm_probe_samples[37]"/>
+        <net name="ofdm_probe_samples[36]"/>
+        <net name="ofdm_probe_samples[35]"/>
+        <net name="ofdm_probe_samples[34]"/>
+        <net name="ofdm_probe_samples[33]"/>
+        <net name="ofdm_probe_samples[32]"/>
+        <net name="ofdm_probe_samples[31]"/>
+        <net name="ofdm_probe_samples[30]"/>
+        <net name="ofdm_probe_samples[29]"/>
+        <net name="ofdm_probe_samples[28]"/>
+        <net name="ofdm_probe_samples[27]"/>
+        <net name="ofdm_probe_samples[26]"/>
+        <net name="ofdm_probe_samples[25]"/>
+        <net name="ofdm_probe_samples[24]"/>
+        <net name="ofdm_probe_samples[23]"/>
+        <net name="ofdm_probe_samples[22]"/>
+        <net name="ofdm_probe_samples[21]"/>
+        <net name="ofdm_probe_samples[20]"/>
+        <net name="ofdm_probe_samples[19]"/>
+        <net name="ofdm_probe_samples[18]"/>
+        <net name="ofdm_probe_samples[17]"/>
+        <net name="ofdm_probe_samples[16]"/>
+        <net name="ofdm_probe_samples[15]"/>
+        <net name="ofdm_probe_samples[14]"/>
+        <net name="ofdm_probe_samples[13]"/>
+        <net name="ofdm_probe_samples[12]"/>
+        <net name="ofdm_probe_samples[11]"/>
+        <net name="ofdm_probe_samples[10]"/>
+        <net name="ofdm_probe_samples[9]"/>
+        <net name="ofdm_probe_samples[8]"/>
+        <net name="ofdm_probe_samples[7]"/>
+        <net name="ofdm_probe_samples[6]"/>
+        <net name="ofdm_probe_samples[5]"/>
+        <net name="ofdm_probe_samples[4]"/>
+        <net name="ofdm_probe_samples[3]"/>
+        <net name="ofdm_probe_samples[2]"/>
+        <net name="ofdm_probe_samples[1]"/>
+        <net name="ofdm_probe_samples[0]"/>
+      </nets>
+    </probe>
+  </probeset>
+</hwsession>
